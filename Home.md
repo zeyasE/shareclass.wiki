@@ -14,6 +14,8 @@ Home Page
 - Join
 
 # Backlog 1.1.1
+- User who want to share screen to other.
+- User who want to see share screen.
 
 # Epics 2
 Host page
@@ -26,6 +28,9 @@ Host page
 - Microphone
 
 # Backlog 2.2.2
+- User who want to save video and share screen.
+- User want to chat to other.
+- User want to share slide.
 
 # Epics 3
 Join page
@@ -36,6 +41,7 @@ Join page
 - Load slide
 
 # Backlog 3.3.3
+- User who want slide or video from friend, teacher or another.
 
 # Members
 Kunanon Chankanasuk
