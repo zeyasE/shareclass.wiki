@@ -1,6 +1,6 @@
 Welcome to the shareclass wiki!
-Title
-# Sharing Screen
+# Title
+### Sharing Screen
 
 Description
 Can share screen from 1 to many screen by browser.It have convenience to for everyone who one to use sharing screen.
