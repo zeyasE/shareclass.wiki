@@ -44,4 +44,7 @@ Join page
 - User who want slide or video from friend, teacher or another.
 
 # Members
-Kunanon Chankanasuk
+Kunanon Chankanasuk 6010505666
+Natthaphat Srichunhavanich 6010504732
+Thithut Warapho 6010502594
+Natchanan Chawapattrasopon 6010505828
